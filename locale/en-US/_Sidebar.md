@@ -10,7 +10,7 @@
   * [Credit Card](Credit-Card)
   * [Alipay Cross-border](Alipay-Cross‐border)
   * [giropay](giropay)
-  * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Wirecard)
+  * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
   * [iDEAL](iDEAL)
   * [Masterpass](Masterpass)
   * [Pay by Bank app](Pay-by-Bank-app)

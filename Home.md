@@ -25,7 +25,7 @@ L’extension Magento 2 prend en charge les modes de paiement suivants:
 - [Carte de crédit](Modes-De-Paiement-Carte-de-crédit)
 - [Alipay Cross-border](Modes-De-Paiement-Alipay-Cross‐border)
 - [giropay](Modes-De-Paiement-giropay)
-- [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Wirecard)
+- [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Crédit-Agricole)
 - [iDEAL](Modes-De-Paiement-iDEAL)
 - [Masterpass](Modes-De-Paiement-Masterpass)
 - [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)

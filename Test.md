@@ -11,7 +11,7 @@ L’extension Magento 2 Crédit Agricole est préconfigurée avec les données d
   * _Pour l’activation, vous devrez saisir l’URL de production, ex.: `https://wpp.wirecard.com`_
 * Le nom d’utilisateur
 * Le mot de passe
-* L’identifiant du compte commerçant (MAID)
+* L’identifiant de compte marchand (MAID)
 * La clé de cryptage
 
 Une fois le processus d’installation terminé, ces informations d’identification de test sont automatiquement affichées dans les champs correspondants sur la [page de configuration spécifique au mode de paiement](La-Configuration).
@@ -29,7 +29,7 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 > Des informations supplémentaires et d’identification de test:
 - [Informations d’identification de test](https://doc.wirecard.com/CreditCard.html#CreditCard_TestCredentials)
 - [Cartes de crédit de test sans 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_Non3D_Process)
-- [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_3D) 
+- [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_3D)
 
 ### Test du mode de paiement Alipay Cross-border
 
@@ -47,7 +47,7 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 
 > Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/giropay.html#giropay_TestCredentials).
 
-### Test du mode de paiement Facture avec garantie de paiement par Wirecard
+### Test du mode de paiement Facture avec garantie de paiement par Crédit-Agricole
 
 Saisissez votre date de naissance (âge minimum: 18).
 
@@ -77,7 +77,7 @@ Aucune autre entrée n’est requise.
 
 | Nom      | IBAN               |
 | -------- | ------------------ |
-| Jane Doe | DE98ZZZ09999999999 |
+| Jane Doe | DE42512308000000060004 |
 
 > Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/SEPA.html#SEPADirectDebit_TestCredentials).
 

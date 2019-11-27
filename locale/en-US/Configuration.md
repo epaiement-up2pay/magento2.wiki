@@ -24,6 +24,7 @@ The higher the number, the further down the payment method will be displayed.
   * For [going live](Going-Live), you will receive credentials after having concluded a Crédit Agricole contract.  
   * Click [here](Testing) for test credentials.
 
+
 ### Authorization and Capture
 Two payment actions are generally available:
 
@@ -37,3 +38,17 @@ Depending on the payment method, you can execute either:
 * **Purchase** only.
 
 For further payment-method-specific configuration, go to the respective payment method configuration page.
+
+ ### Payment Method Logos
+ The Crédit Agricole Magento 2 Extension is equipped with default images of payment method logos/icons. You can replace them with your own payment method images:
+
+ 1. **Requirement:** The Crédit Agricole Magento 2 Extension must be [installed](Installation) on your server.
+ 2. On your server, go to your Magento 2 installation directory.
+ 3. Go to the ``view``/``frontend``/``web``/``images`` subfolder.
+ 4. Replace the logo/icon there with your own.
+    - Use the same names as for the default images.  
+    - Format of images must be ``.png``.  
+    - You can find the default images in the [Crédit Agricole Magento 2 Extension Repository](https://github.com/epaiement-up2pay/magento2/tree/master/view/frontend/web/images).
+
+> _A subsequent update of the Crédit Agricole Magento 2 Extension overwrites all customized images with the latest standard version._  
+> _After an update you have to change your payment method logos/icons again._

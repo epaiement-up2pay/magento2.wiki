@@ -11,6 +11,7 @@ Installer/activer votre serveur Web:
 
 Installez les bibliothèques/modules PHP suivants:
 
+- simplexml
 - cURL
 - ZIP
 - zlib
@@ -49,7 +50,7 @@ Composer ajoute à présent les fichiers de l’extension dans le dossier _fourn
    `php bin/magento setup:di:compile`
 
    `php bin/magento cron:install`
-  
+
    `php bin/magento indexer:reindex`
 
    `php bin/magento cache:flush`

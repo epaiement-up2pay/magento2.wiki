@@ -47,7 +47,7 @@ Les paiements par carte de crédit avec l’extension Crédit Agricole prennent 
 
 3. Sélectionnez **Crédit Agricole Paiement en un clic** pour activer le paiement en un clic:
 
-[![Configuration Carte de crédit](img/thumbs/Credit_Agricole_Credit_Card_ed_scal.png)](img/Credit_Agricole_Credit_Card_ed.png) </br>
+![Configuration Carte de crédit](img/Credit_Agricole_One_Click_Checkout_ed.png) </br>
 
 Si cette option est **Activée,** le consommateur sera invité à enregistrer les données de sa carte de crédit pour une utilisation ultérieure.
 
