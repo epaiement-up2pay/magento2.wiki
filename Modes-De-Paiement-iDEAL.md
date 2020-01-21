@@ -27,11 +27,11 @@ Les transactions réussies (par ex. les paiements de commandes) sont capturées/
 2. Cliquez sur **Vue** dans la colonne **Action** pour afficher les détails de la commande. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.: </br>
   [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) </br>
 
+iDEAL prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via iDEAL, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
+
 Le type de transaction **Virement SEPA** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
 
-L’option **Remboursement** partiel est également disponible. Il est possible de faire un **Remboursement** partiel jusqu’au remboursement complet du paiement.
-
-iDEAL prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via iDEAL, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
+L’option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu’au remboursement complet du paiement.
 
 Allez sur la page [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur) pour accéder au guide étape par étape pour les types de transaction **annulation,** **capture de données** et **remboursement.**
 

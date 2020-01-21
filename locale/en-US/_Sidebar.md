@@ -12,7 +12,6 @@
   * [giropay](giropay)
   * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
   * [iDEAL](iDEAL)
-  * [Masterpass](Masterpass)
   * [Pay by Bank app](Pay-by-Bank-app)
   * [Payment On Invoice / Payment In Advance ](Payment-On-Invoice-and-Payment-In-Advance)
   * [PayPal](PayPal)

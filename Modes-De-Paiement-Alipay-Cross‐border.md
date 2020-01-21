@@ -30,7 +30,7 @@ Alipay Cross-border prend en charge l’opération de traitement ultérieur **Re
 
 Le type de transaction **Remboursement-débit** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
 
-L’option **Remboursement** partiel est également disponible. Il est possible de faire un **Remboursement** partiel jusqu’au remboursement complet du paiement.
+L’option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu’au remboursement complet du paiement.
 
 Allez sur la page [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur) pour accéder au guide étape par étape pour les types de transaction **annulation,** **capture de données** et **remboursement.**
 

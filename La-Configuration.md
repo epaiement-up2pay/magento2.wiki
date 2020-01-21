@@ -38,3 +38,18 @@ Selon le mode de paiement, vous pouvez exécuter soit:
 -  uniquement **Achat.**
 
 Allez sur la page de configuration du mode de paiement en question pour une configuration supplémentaire du mode de paiement.
+
+### Logos du mode de paiement
+
+L’extension Crédit Agricole Magento 2 est équipée d'images par défaut des logos/icônes du mode de paiement. Vous pouvez les remplacer par vos propres images de mode de paiement:
+
+1. **Exigence:** L’extension Crédit Agricole Magento 2 doit être [installée](Instructions-d'installation) sur votre serveur.
+2. Sur votre serveur, allez à votre répertoire d'installation Magento 2.
+3. Allez au sous-dossier ``view``/``frontend``/``web``/``images``.
+4. Remplacez les logos/icônes qui s'y trouvent par les vôtres.
+   - Utilisez les mêmes noms que pour les images par défaut.
+   - Le format des images doit être ``.png``.
+   - Vous trouverez les images par défaut dans le [répertoire de l’extension Crédit Agricole Magento 2](https://github.com/epaiement-up2pay/magento2/tree/master/view/frontend/web/images).
+
+> _Une mise à jour de l’extension Crédit Agricole Magento 2 écrase toutes les images personnalisées avec la dernière version standard._  
+> _Après une mise à jour, vous devez modifier de nouveau vos logos/icônes du mode de paiement._

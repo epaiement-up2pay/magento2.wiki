@@ -27,11 +27,11 @@ Successful transactions (i.e. payments for orders) are captured/invoiced automat
 2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:</br>
   [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) </br>
 
+iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
+
 **Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
-
-iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.
 

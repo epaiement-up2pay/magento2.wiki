@@ -1,17 +1,25 @@
 # **Crédit Agricole Magento 2 Extension**
+
 ## Quick Start
+
 1. [Download the Crédit Agricole Magento 2 Extension](https://github.com/epaiement-up2pay/magento2/releases).
 2. [Install](Installation) it in your shop system.
 2. [Configure](Configuration) your payment methods. Each payment method requires separate configuration.
-***
+
+---
+
 What are Crédit Agricole Shop Extensions?   Learn more on our [General Information](Crédit-Agricole-Shop-Extensions-General-Information) page.  
 All Crédit Agricole Shop Extensions are free of charge; please be sure to agree to the [Crédit Agricole Terms of Use](Terms-of-Use) and [Legal Notice](Legal-Notice).
 
 <!--Start Exclusion--><!--Stop Exclusion-->
+
 ## Free Trial
+
 Test the Crédit Agricole Magento 2 Extension now - *no costs, no charges, no contract, no commitment.*  
 The extension is pre-configured with test data, so just install it and get started.  
 If you need any help, contact [Crédit Agricole Support](Contact-Information) for free.
+
+<!--Start Exclusion--><!--Stop Exclusion-->
 
 ## Supported Payment Methods
 
@@ -22,7 +30,6 @@ The Magento 2 Extension supports the following payment methods:
 * [giropay](giropay)
 * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
 * [iDEAL](iDEAL)
-* [Masterpass](Masterpass)
 * [Pay by Bank app](Pay-by-Bank-app)
 * [Payment On Invoice / Payment In Advance](Payment-On-Invoice-and-Payment-In-Advance)
 * [PayPal](PayPal)
@@ -32,19 +39,20 @@ The Magento 2 Extension supports the following payment methods:
 
 You can test all listed payment methods for free.
 
-*Note: For real-life transactions, you may only use those payment methods you have purchased and which have been enabled by Crédit Agricole. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information).*  
+> _For real-life transactions, you may only use those payment methods you have purchased and which have been enabled by Crédit Agricole. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._  
 
 ## Supported Languages
 
-* Chinese, simplified
-* Chinese, traditional
-* English
-* French
-* German
-* Indonesian
-* Japanese
-* Korean
+- Chinese, simplified
+- Chinese, traditional
+- English
+- French
+- German
+- Indonesian
+- Japanese
+- Korean
 
 ## Additional Payment Methods  
-Add more payments methods with the [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Crédit Agricole REST API](https://doc.wirecard.com).</br>
+
+Add more payment methods with the [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Crédit Agricole REST API](https://doc.wirecard.com).</br>
 Want to contribute? Send us a pull-request right here on GitHub and we will get in touch with you.  

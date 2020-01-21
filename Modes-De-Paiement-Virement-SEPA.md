@@ -2,7 +2,7 @@ Le virement SEPA n’est pas un mode de paiement au sens traditionnel du terme. 
 
 Une configuration correcte du virement SEPA est requise pour pouvoir effectuer les remboursements avec les modes de paiement [iDEAL](Modes-De-Paiement-iDEAL), [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA) et [Sofort.](Modes-De-Paiement-Sofort.)
 
-# Configuration virement SEPA
+# Configuration Virement SEPA
 
 1. Sélectionnez **Boutiques/Configuration.**
 
@@ -28,7 +28,7 @@ _Remarque: Vous pouvez commander l’option **cross-MAID** (cross-payment-method
 
 Le type de transaction **Virement SEPA** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
 
-L’option **Remboursement** partiel est également disponible. Il est possible de faire un **Remboursement** partiel jusqu’au remboursement/capture complet du paiement.
+L’option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu’au remboursement complet du paiement.
 
 Allez sur la page [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur) pour accéder au guide étape par étape pour les types de transaction **annulation,** **capture de données** et **remboursement.**
 

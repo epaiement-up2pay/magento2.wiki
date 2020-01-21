@@ -27,7 +27,7 @@ Install the following PHP libraries/modules:
 * json
 * iconv
 
-We also recommend to add Composer to your PATH, e.g. </br> `apt-get install -y git`  
+We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y git`  
 `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
 
 ## Installing the Extension
