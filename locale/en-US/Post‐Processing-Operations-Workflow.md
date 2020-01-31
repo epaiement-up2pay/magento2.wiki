@@ -1,4 +1,4 @@
-The Magento 2 Shop Extension supports
+The Crédit Agricole Magento 2 Extension supports
 
   * payment cancelation (void),
   * full amount capture and refund,

@@ -1,4 +1,4 @@
-﻿L’extension de boutique Magento 2 supporte
+﻿L’extension Crédit Agricole Magento 2 supporte
 
 - annulation de paiement (void),
 - capture de données et remboursement du montant total,

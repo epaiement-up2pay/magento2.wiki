@@ -6,7 +6,7 @@ La carte de crédit est l’un des modes de paiement les plus fréquemment utili
 
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
-3. Sélectionnez **Crédit Agricole Carte de crédit** pour ouvrir la page de configuration Carte de crédit:
+3. Sélectionnez **Crédit Agricole Carte de crédit** pour ouvrir la page de configuration Carte de crédit :
 
 [![Configuration Carte de crédit ](img/thumbs/Credit_Agricole_magento2-ee-creditcard-wpp_scal.png)](img/Credit_Agricole_magento2-ee-creditcard-wpp.png) </br>
 
@@ -20,22 +20,37 @@ En fonction de la valeur de la commande, vous devrez envisager de réduire les r
 
 Les paramètres des valeurs plafond définies ici doivent correspondre aux valeurs plafond définies dans votre contrat acquéreur. Les paramètres du contrat d’acquisition ne peuvent pas être annulés par les paramètres de l’extension.
 
-Les six exemples ci-après vous aident à définir les plafonds en fonction de la valeur de la commande:  
+Les six exemples ci-après vous aident à définir les plafonds en fonction de la valeur de la <br/> commande : <br/>
 [![Paramètres de configuration 3-D](img/thumbs/pm/creditcard/creditcard-ssl-3d-new_700px.png)](img/pm/creditcard/creditcard-ssl-3d-new.png)
 
 ## Action de paiement
 
-Deux actions de paiement différentes sont possibles avec le mode de paiement Carte de crédit:
+Deux actions de paiement différentes sont possibles avec le mode de paiement Carte de crédit :
 
-**1. Autorisation:** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
+**1. Autorisation :** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
 
 - Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **autorisation.**
 - La commande créée dans la gestion des commandes Magento 2 aura le statut **Autorisé.**
 
-**2. Capture de données:** Définit l’action de paiement sur **Capture de données** pour facturer automatiquement les paiements des commandes.
+**2. Capture de données :** Définit l’action de paiement sur **Capture de données** pour facturer automatiquement les paiements des commandes.
 
 - Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **achat.**
 - La commande créée dans la gestion des commandes Magento 2 aura le statut **En cours de traitement.**
+
+## Indicateur de défi
+
+Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte de crédit à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard.html#CreditCard_PSD2_SCA).
+
+> _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP2)](https://doc.wirecard.com/CreditCard.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
+
+Options disponibles :
+
+* **Pas de préférence** (par défaut).
+* **Aucun défi demandé :** Sélectionnez cette option si vous ne voulez pas demander une SCA pour chaque transaction par carte de crédit. Si cette option est sélectionnée, il peut y avoir un taux de change plus élevé mais également une augmentation du risque de fraude.
+
+  > _Aucun transfert de responsabilité n’a lieu._
+
+* **Défi demandé :** Sélectionnez cette option pour demander une SCA pour chaque transaction par carte de crédit. Si cette option est sélectionnée, cela peut réduire la fraude mais également entraîner un taux de change plus faible.
 
 ## Paiement en un clic
 
@@ -45,7 +60,7 @@ Les paiements par carte de crédit avec l’extension Crédit Agricole prennent 
 
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
-3. Sélectionnez **Crédit Agricole Paiement en un clic** pour activer le paiement en un clic:
+3. Sélectionnez **Crédit Agricole Paiement en un clic** pour activer le paiement en un clic :
 
 ![Configuration Carte de crédit](img/Credit_Agricole_One_Click_Checkout_ed.png) </br>
 
@@ -55,27 +70,27 @@ Si cette option est **Activée,** le consommateur sera invité à enregistrer le
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Ventes/Commandes** pour accéder aux opérations de traitement ultérieur:
+1. Sélectionnez **Ventes/Commandes** pour accéder aux opérations de traitement ultérieur :
    ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
 
    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) </br>
 
-2. Cliquez sur **Vue** dans la colonne **Action** pour afficher les détails de la commande. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.: </br>
+2. Cliquez sur **Vue** dans la colonne **Action** pour afficher les détails de la commande. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. : </br>
    [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) </br>
 
-En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur par carte de crédit:
+En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur par carte de crédit :
 
-## Action de paiement: **autorisation**
+## Action de paiement : **autorisation**
 
-**1. Annulation:** Déclenche le type de transaction **annulation-autorisation.** Le paiement sera annulé.
+**1. Annulation :** Déclenche le type de transaction **annulation-autorisation.** Le paiement sera annulé.
 
-**2. Capture de données:** Déclenche le type de transaction **capture de données-autorisation.** Le paiement sera capturé/facturé.
+**2. Capture de données :** Déclenche le type de transaction **capture de données-autorisation.** Le paiement sera capturé/facturé.
 
-**3. Remboursement:** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
+**3. Remboursement :** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
 
-## Action de paiement: **capture de données**
+## Action de paiement : **capture de données**
 
-**1. Remboursement:** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé.
+**1. Remboursement :** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé.
 
 L’option **Remboursement partiel/Capture de données** est également disponible. Il est possible de faire un **Remboursement partiel/Capture de données** jusqu’au remboursement complet du paiement.
 
