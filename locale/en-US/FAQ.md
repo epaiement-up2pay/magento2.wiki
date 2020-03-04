@@ -14,3 +14,9 @@ All post-processing operations performed in the Magento 2 admin panel appear in 
 Magento 2 offers the options **Capture Offline** and **Refund Offline.** Both affect stock management but do not trigger cash flows. Amounts that have been captured/refunded offline cannot be captured/refunded online with the shop extension.  
 
 *Note: We strongly recommend to avoid this option.*
+
+## Which Magento 2 features are not supported by the Crédit Agricole Magento 2 Extension?
+Unfortunately, the extension does currently not support
+- multistore and multishipping functionality,
+- onepage checkout, and
+- discount handling.
