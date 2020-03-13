@@ -4,11 +4,11 @@
 L’extension Magento 2 Crédit Agricole est préconfigurée avec les données de test suivantes:
 
 * L’URL du serveur Crédit Agricole
-  * En test: `https://api-test.wirecard.com`
-  * _Pour l’activation, vous devrez saisir l’URL de production, ex.: `https://api.wirecard.com`_
+  * En test: `https://api-test.secure.epaiement-up2pay.fr/`
+  * _Pour l’activation, vous devrez saisir l’URL de production, ex.: </br> `https://api.secure.epaiement-up2pay.fr/`_
 * Pour les cartes de crédit: l’URL de la Crédit Agricole Payment Page v2 (URL WPP v2)
-  * En test: `https://wpp-test.wirecard.com`
-  * _Pour l’activation, vous devrez saisir l’URL de production, ex.: `https://wpp.wirecard.com`_
+  * En test: `https://page-test.secure.epaiement-up2pay.fr/`
+  * _Pour l’activation, vous devrez saisir l’URL de production, ex.: </br> `https://page.secure.epaiement-up2pay.fr/`_
 * Le nom d’utilisateur
 * Le mot de passe
 * L’identifiant de compte marchand (MAID)
@@ -30,7 +30,7 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 - [Informations d’identification de test](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
 - [Cartes de crédit de test sans 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
 - [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
-<!-- - [Cartes de crédit de test avec 3D Secure 2](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)-->
+- [Cartes de crédit de test avec 3D Secure 2](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)
 
 ### Test du mode de paiement Alipay Cross-border
 
@@ -48,7 +48,7 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 
 > Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/giropay_Main.html#giropay_TestCredentials).
 
-### Test du mode de paiement Facture avec garantie de paiement par Crédit-Agricole
+### Test du mode de paiement Facture avec garantie de paiement par Crédit Agricole
 
 Saisissez votre date de naissance (âge minimum: 18).
 
