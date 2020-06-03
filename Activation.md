@@ -14,4 +14,4 @@ Ouvrez la [page de configuration du mode de paiement sélectionné](La-Configura
 - Entrez le **mot de passe** indiqué dans votre contrat Crédit Agricole.
 - Entrez l’**identifiant de compte marchand (MAID)** indiqué dans votre contrat Crédit Agricole.
 - Entrez la **Secret Key** indiquée dans votre contrat Crédit Agricole.
-- (Pour les cartes de crédit, entrez le **MAID 3-D Secure** et la **Secret Key 3-D Secure** indiqués dans votre contrat Crédit Agricole.)
+- (Pour les cartes de crédit, entrez le **MAID 3D Secure** et la **Secret Key 3D Secure** indiqués dans votre contrat Crédit Agricole.)

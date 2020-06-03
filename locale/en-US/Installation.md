@@ -36,7 +36,7 @@ We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y g
 <!-- Start exclusion -->
 2. Add the dependency via Composer: <br/>
    `composer require epaiement-up2pay/magento2` <br/>
-   
+
    Composer has now added the extension files to the *vendor* folder. The Crédit Agricole Magento 2 Extension is installed, but disabled.
 <!-- Stop exclusion -->
 3. Enable the extension and update the database schema:  
@@ -51,7 +51,7 @@ We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y g
 
    `php bin/magento cache:flush` <br/>(if you execute this command as root, make sure to have access rights to the folders)
 
-   > _Make sure that cronjobs are running. Depending on your operating system, this can be done with_ `service cron reload` _and_ `service cron start`
+   > _Make sure that cron jobs are running. Depending on your operating system, this can be done with_ `service cron reload` _and_ `service cron start`
 
 5. To verify the successful installation, invoke the command `php bin/magento module:status`  
 

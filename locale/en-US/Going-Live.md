@@ -13,4 +13,4 @@ Open the [payment-method-specific configuration page](Configuration):
 * Enter the **Password** according to your Crédit Agricole contract.
 * Enter the **Merchant Account ID (MAID)** according to your Crédit Agricole contract.
 * Enter the **Secret Key** according to your Crédit Agricole contract.
-* (For Credit Card, enter the **3-D Secure MAID** and **3-D Secure Secret Key** according to your Crédit Agricole contract.)
+* (For Credit Card, enter the **3D Secure MAID** and **3D Secure Secret Key** according to your Crédit Agricole contract.)

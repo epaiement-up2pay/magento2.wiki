@@ -28,7 +28,7 @@ SEPA Direct Debit payment can be performed with two different payment actions:
 **1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer and thus only reserved. For debit, you have to confirm/capture the amount manually.
    * This payment action triggers the transaction type **authorization** for payment method SEPA Direct Debit.
 
-**2. Capture:** Payments for orders are captured/invoiced automatically.
+**2. Purchase:** Payments for orders are captured/invoiced automatically.
    * This payment action triggers the transaction type **debit** for payment method SEPA Direct Debit.
 
 SEPA Direct Debit payments require a notification from SEPA to be completed. Therefore, SEPA Direct Debit Payments are labeled as **Pending** for up to two days.
@@ -55,12 +55,12 @@ Depending on your **Payment Action** settings, there are different options for t
 
 **2. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded.
 
+You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
 
-## Payment Action **Capture**
+## Payment Action **Purchase**
 **1. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded.
 
-
-You also have the option of partial **Refund/Capture.** Partial **Refund/Capture** is possible until the payment has been refunded/captured in full.
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 SEPA Direct Debit supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for SEPA Direct Debit, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 

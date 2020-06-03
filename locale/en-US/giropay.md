@@ -13,11 +13,12 @@ giropay is a popular e-commerce payment method in Germany. Consumers can make on
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
 ## Payment Action
-giropay payment allows only the payment action **Capture,** which triggers the transaction type **debit** for giropay.  
+giropay transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for giropay.  
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
 # Supported Post-processing Operations
-giropay currently does not support post-processing operations.
+
+Post-processing operations are currently not available for giropay.
 
 
 ***

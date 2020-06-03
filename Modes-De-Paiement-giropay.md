@@ -16,12 +16,12 @@ Si ce champ est défini sur **Oui,** des données supplémentaires seront envoy�
 
 ## Action de paiement
 
-Le paiement avec le mode de paiement giropay n’admet que l’option **Capture de données,** qui déclenche le type de transaction **débit.**  
+Le paiement avec le mode de paiement giropay n’admet que l’option **Achat,** qui déclenche le type de transaction **débit.**  
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
 # Opérations de traitement ultérieur prises en charge
 
-giropay ne permet pas pas actuellement les opérations de traitement ultérieur.
+Les opérations de traitement ultérieur ne sont actuellement pas disponibles pour giropay.
 
 ---
 

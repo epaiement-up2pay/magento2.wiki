@@ -12,7 +12,7 @@ Sofort (appelé également Pay Now., Transfert bancaire en ligne., précédemmen
 
 ## Action de paiement
 
-Les transactions par Sofort n’admettent que l’option **Capture de données** et la transaction **débit** est déclenchée avec le mode de paiement Sofort.
+Les transactions par Sofort n’admettent que l’option **Achat** et la transaction **débit** est déclenchée avec le mode de paiement Sofort.
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 

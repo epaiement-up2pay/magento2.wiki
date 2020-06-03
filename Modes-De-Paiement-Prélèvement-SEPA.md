@@ -32,7 +32,7 @@ Deux actions de paiement différentes sont possibles avec le mode de paiement Pr
 
 - Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **autorisation.**
 
-**2. Capture de données:** Les paiements des commandes sont capturés/facturés automatiquement.
+**2. Achat:** Les paiements des commandes sont capturés/facturés automatiquement.
 
 - Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **débit.**
 
@@ -64,11 +64,13 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **2. Remboursement:** Déclenche le type de transaction **virement SEPA.** Le paiement/la facture sera remboursé.
 
-## Action de paiement: **capture de données**
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'à la capture complète ou le remboursement total du paiement.
+
+## Action de paiement: **achat**
 
 **1. Remboursement:** Déclenche le type de transaction **virement SEPA.** Le paiement/la facture sera remboursé.
 
-L’option **Remboursement partiel/Capture de données** est également disponible. Il est possible de faire un **Remboursement partiel/Capture de données** jusqu’au remboursement complet du paiement.
+L’option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu’au remboursement complet du paiement.
 
 Le prélèvement SEPA prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements par prélèvement SEPA, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
 

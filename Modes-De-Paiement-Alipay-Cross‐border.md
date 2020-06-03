@@ -13,7 +13,7 @@ Alipay Cross-border est l’un des systèmes de portefeuille électronique les p
 Si ce champ est défini sur **Oui,** des données supplémentaires seront envoyées pour la prévention de la fraude. Ces renseignements complémentaires incluent l’adresse de facturation/livraison, le panier de commande et le descripteur.
 
 ## Action de paiement
-Le paiement avec le mode de paiement Alipay Cross-border n’admet que l’option **Capturer** qui déclenche le type de transaction **débit.**  
+Le paiement avec le mode de paiement Alipay Cross-border n’admet que l’option **Achat** qui déclenche le type de transaction **débit.**  
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
 

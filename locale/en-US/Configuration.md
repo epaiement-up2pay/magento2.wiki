@@ -25,11 +25,11 @@ The higher the number, the further down the payment method will be displayed.
   * Click [here](Testing) for test credentials.
 
 
-### Authorization and Capture
+### Authorization and Purchase
 Two payment actions are generally available:
 
 * **Authorization:** The amount will be authorized only. You need to capture it manually later.
-* **Capture:** The amount will be deposited immediately and automatically.
+* **Purchase:** The amount will be deposited immediately and automatically.
 
 Depending on the payment method, you can execute either:
 

@@ -8,11 +8,11 @@ L’application Pay by Bank n’est *disponible qu’au Royaume-Uni.* L’applic
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
 3. Sélectionnez **Crédit Agricole application Pay by Bank** pour ouvrir la page de configuration application bancaire de paiement:
-  
+
   [![Configuration application Pay by Bank ](img/thumbs/Credit_Agricole_Pay_by_Bank_app_ed_scal.png)](img/Credit_Agricole_Pay_by_Bank_app_ed.png) </br>
 
 ## Action de paiement
-Les transactions via l’application Pay by Bank n’autorisent que l’action de paiement **Capture de données,** et la transaction **débit** est déclenchée avec le mode de paiement via l’application bancaire de paiement.  
+Le paiement avec le mode de paiement Application Pay by Bank n’admet que l’option **Achat** qui déclenche le type de transaction **débit.**   
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 

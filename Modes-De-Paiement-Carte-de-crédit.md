@@ -14,14 +14,14 @@ La carte de crédit est l’un des modes de paiement les plus fréquemment utili
 
 Si ce champ est défini sur **Oui,** des données supplémentaires seront envoyées pour la prévention de la fraude. Ces renseignements complémentaires incluent l’adresse de facturation/livraison, le panier de commande et le descripteur.
 
-## Plafonds avec et sans 3-D Secure
+## Plafonds avec et sans 3D Secure
 
-En fonction de la valeur de la commande, vous devrez envisager de réduire les risques de non-paiement et simplifier le processus de paiement. Par conséquent, l’extension permet de configurer des plafonds avec et sans 3-D Secure.
+En fonction de la valeur de la commande, vous devrez envisager de réduire les risques de non-paiement et simplifier le processus de paiement. Par conséquent, l’extension permet de configurer des plafonds avec et sans 3D Secure.
 
 Les paramètres des valeurs plafond définies ici doivent correspondre aux valeurs plafond définies dans votre contrat acquéreur. Les paramètres du contrat d’acquisition ne peuvent pas être annulés par les paramètres de l’extension.
 
 Les six exemples ci-après vous aident à définir les plafonds en fonction de la valeur de la <br/> commande : <br/>
-[![Paramètres de configuration 3-D](img/thumbs/pm/creditcard/creditcard-ssl-3d-new_700px.png)](img/pm/creditcard/creditcard-ssl-3d-new.png)
+[![Paramètres de configuration 3D](img/thumbs/pm/creditcard/creditcard-ssl-3d-new_700px.png)](img/pm/creditcard/creditcard-ssl-3d-new.png)
 
 ## Action de paiement
 
@@ -32,7 +32,7 @@ Deux actions de paiement différentes sont possibles avec le mode de paiement Ca
 - Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **autorisation.**
 - La commande créée dans la gestion des commandes Magento 2 aura le statut **Autorisé.**
 
-**2. Capture de données :** Définit l’action de paiement sur **Capture de données** pour facturer automatiquement les paiements des commandes.
+**2. Achat :** Définit l’action de paiement sur **Achat** pour facturer automatiquement les paiements des commandes.
 
 - Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **achat.**
 - La commande créée dans la gestion des commandes Magento 2 aura le statut **En cours de traitement.**
@@ -68,6 +68,64 @@ Si cette option est **Activée,** le consommateur sera invité à enregistrer le
 
 **Le paiement par carte de crédit** figurera dans la liste des modes de paiement disponibles lorsque le consommateur procédera au règlement la prochaine fois. Les données de la carte de crédit ne doivent pas être modifiées et peuvent être supprimées à tout moment.
 
+
+# Limite de caractères pour les données du titulaire de carte
+
+Le traitement par carte de crédit peut rencontrer une erreur si certaines données du titulaire de carte dépassent la limite maximum de caractères.
+
+Pour éviter tous problèmes de traitement, configurez Magento 2 pour limiter le nombre de caractères pour les champs de saisie suivants :
+
+<table>
+<tr>
+ <th colspan="2">Champs</th>
+ <th>Taille</th>
+</tr>
+<tr>
+ <td rowspan="4">Account Holder</td>
+ <td>Email Address</td>
+ <td>64</td>
+</tr>
+<tr>
+ <td>First Name</td>
+ <td>32</td>
+</tr>
+<tr>
+ <td>Last Name</td>
+ <td>50</td>
+</tr>
+<tr>
+ <td>Phone Number</td>
+ <td>32</td>
+</tr>
+<tr>
+ <td rowspan="7">Billing Address / Shipping Address </td>
+ <td>Street Address 1</td>
+ <td>50</td>
+</tr>
+<tr>
+ <td>Street Address 2</td>
+ <td>50</td>
+</tr>
+<tr>
+ <td>Street Address 3</td>
+ <td>50</td>
+</tr>
+<td>City</td>
+<td>50</td>
+</tr>
+<tr>
+<td>State / Province</td>
+<td>3</td>
+</tr>
+<tr>
+<td>ZIP / Postal Code</td>
+<td>16</td>
+</tr>
+<td>Country</td>
+<td>2</td>
+</tr>
+</table>
+
 # Opérations de traitement ultérieur prises en charge
 
 1. Sélectionnez **Ventes/Commandes** pour accéder aux opérations de traitement ultérieur :
@@ -88,11 +146,13 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **3. Remboursement :** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
 
-## Action de paiement : **capture de données**
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'à la capture complète ou le remboursement total du paiement.
+
+## Action de paiement : **achat**
 
 **1. Remboursement :** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé.
 
-L’option **Remboursement partiel/Capture de données** est également disponible. Il est possible de faire un **Remboursement partiel/Capture de données** jusqu’au remboursement complet du paiement.
+L’option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu’au remboursement complet du paiement.
 
 Allez sur la page [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur) pour accéder au guide étape par étape pour les types de transaction **annulation,** **capture de données** et **remboursement.**
 

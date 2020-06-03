@@ -14,7 +14,7 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
 ## Payment Action
-Alipay Cross-border payment allows only the payment action **Capture,** which triggers the transaction type **debit** for Alipay Cross-border.  
+Alipay Cross-border payment allows only payment action **Purchase,** which triggers the transaction type **debit** for Alipay Cross-border.  
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
 

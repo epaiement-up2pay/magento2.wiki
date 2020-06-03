@@ -10,7 +10,7 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
   [![Sofort Configuration](img/thumbs/Credit_Agricole_Sofort._ed_scal.png)](img/Credit_Agricole_Sofort._ed.png)
 
 ## Payment Action
-Sofort transactions allow only payment action **Capture,** which triggers the transaction type **debit** for payment method Sofort.
+Sofort transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Sofort.
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 

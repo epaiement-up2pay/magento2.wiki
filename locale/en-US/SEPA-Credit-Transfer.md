@@ -28,7 +28,7 @@ The following fields are *mandatory:*
 
 **Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded.
 
-You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded/captured in full.
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.
 

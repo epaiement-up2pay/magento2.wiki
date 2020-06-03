@@ -54,7 +54,7 @@ Nous vous recommandons également d’ajouter Composer à votre PATH, par exempl
    `php bin/magento cache:flush`<br/>
    (si vous exécutez cette commande comme utilisateur root, assurez-vous d’avoir les droits d’accès aux dossiers)
 
-   > _Assurez-vous que les crons sont exécutés. Selon votre système d’exploitation, ceci peut être réalisé avec_ `service cron reload` _et_ `service cron start`
+   > _Assurez-vous que les tâches Cron sont exécutés. Selon votre système d’exploitation, ceci peut être réalisé avec_ `service cron reload` _et_ `service cron start`
 
 5. Pour vérifier si l’installation a réussi, tapez la commande `php bin/magento module:status`
 

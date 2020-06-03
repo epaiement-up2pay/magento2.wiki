@@ -10,7 +10,7 @@ Pay by Bank app is currently *available only in the UK.* You can use Pay by Bank
 [![Pay by bank app Configuration](img/thumbs/Credit_Agricole_Pay_by_Bank_app_ed_scal.png)](img/Credit_Agricole_Pay_by_Bank_app_ed.png) </br>
 
 ## Payment Action
-Pay by Bank app transactions allow only payment action **Capture,** <!--**Purchase,** --> which triggers the transaction type **debit** for payment method Pay by Bank app.  
+Pay by Bank app transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Pay by Bank app.  
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 

@@ -14,13 +14,13 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
 
-## Non 3-D Secure and 3-D Secure Limits
-Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring Non 3-D Secure and 3-D Secure limits.  
+## Non 3D Secure and 3D Secure Limits
+Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring Non 3D Secure and 3D Secure limits.  
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by extension settings.
 
 The following six examples assist you in setting the limits according to the order value:  
-[![3-D Configuration settings](img/thumbs/pm/creditcard/creditcard-ssl-3d-new_700px.png)](img/pm/creditcard/creditcard-ssl-3d-new.png)
+[![3D Configuration Settings](img/thumbs/pm/creditcard/creditcard-ssl-3d-new_700px.png)](img/pm/creditcard/creditcard-ssl-3d-new.png)
 
 
 ## Payment Action
@@ -31,7 +31,7 @@ Credit Card payment can be performed using two different payment actions:
   * This payment action triggers the transaction type **authorization** for payment method Credit Card.
   * The order created in Magento 2 order management will be labeled as **Authorized.**
 
-**2. Capture:** Set payment action to **Capture** to invoice payments of orders automatically.
+**2. Purchase:** Set payment action to **Purchase** to invoice payments of orders automatically.
   * This payment action triggers the transaction type **purchase** for payment method Credit Card.
   * The order created in Magento 2 order management will be labeled as **Processing.**
 
@@ -67,6 +67,63 @@ If this feature is **Enabled,** consumers will be asked to save their credit car
 **Credit Card** will be listed as one of the available payment methods the next time the consumer proceeds to the checkout. Credit card details do not have to be modified and can be deleted at any time.
 
 
+# Character Limit for Cardholder Data
+
+Credit Card processing may run into an error if certain cardholder data exceed the maximum character limit.
+
+To avoid processing issues, adjust Magento 2 to limit the number of characters for the following input fields:
+
+<table>
+<tr>
+ <th colspan="2">Field</th>
+ <th>Size</th>
+</tr>
+<tr>
+ <td rowspan="4">Account Holder</td>
+ <td>Email Address</td>
+ <td>64</td>
+</tr>
+<tr>
+ <td>First Name</td>
+ <td>32</td>
+</tr>
+<tr>
+ <td>Last Name</td>
+ <td>50</td>
+</tr>
+<tr>
+ <td>Phone Number</td>
+ <td>32</td>
+</tr>
+<tr>
+ <td rowspan="7">Billing Address / Shipping Address </td>
+ <td>Street Address 1</td>
+ <td>50</td>
+</tr>
+<tr>
+ <td>Street Address 2</td>
+ <td>50</td>
+</tr>
+<tr>
+ <td>Street Address 3</td>
+ <td>50</td>
+</tr>
+<td>City</td>
+<td>50</td>
+</tr>
+<tr>
+<td>State / Province</td>
+<td>3</td>
+</tr>
+<tr>
+<td>ZIP / Postal Code</td>
+<td>16</td>
+</tr>
+<td>Country</td>
+<td>2</td>
+</tr>
+</table>
+
 # Supported Post-Processing Operations
 1. Select **Sales/Orders** to access post-processing operations:
   ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
@@ -85,10 +142,12 @@ Depending on your **Payment Action** settings, there are different post-processi
 
 **3. Refund:** Triggers transaction type **refund-capture.** The payment/invoice will be refunded.
 
-## Payment Action **Capture**
+You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
+
+## Payment Action **Purchase**
 **1. Refund:** Triggers transaction type **refund-purchase.** The payment/invoice will be refunded.
 
-You also have the option of partial **Refund/Capture.** Partial **Refund/Capture** is possible until the payment has been refunded/captured in full.
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.
 

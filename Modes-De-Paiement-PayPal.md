@@ -12,14 +12,14 @@ PayPal est un service mondial de paiement en ligne qui traite les paiements en l
 
 ## Action de paiement
 
-Deux actions de paiement différentes sont possibles avec le mode de paiement PayPal: 
+Deux actions de paiement différentes sont possibles avec le mode de paiement PayPal:
 
 **1. Autorisation:** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
 
 - Cette action de paiement du mode de paiement PayPal déclenche le type de transaction **autorisation.**
 - La commande créée dans la gestion des commandes Magento 2 aura le statut **Autorisé.**
 
-**2. Capture de données:** Les paiements des commandes sont capturés/facturés automatiquement.
+**2. Achat:** Les paiements des commandes sont capturés/facturés automatiquement.
 
 - Cette action de paiement du mode de paiement PayPal déclenche le type de transaction **achat.**
 - La commande créée dans la gestion des commandes Magento 2 aura le statut **En cours de traitement.**
@@ -53,11 +53,13 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **3. Remboursement:** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
 
-## Action de paiement: **capture de données**
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'à la capture complète ou le remboursement total du paiement.
+
+## Action de paiement: **achat**
 
 **1. Remboursement:** Déclenche le type de transaction **remboursement-débit.** Le paiement/la facture sera remboursé.
 
-L’option **Remboursement partiel/Capture de données** est également disponible. Il est possible de faire un **Remboursement partiel/Capture de données** jusqu’au remboursement complet du paiement.
+L’option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu’au remboursement complet du paiement.
 
 Allez sur la page [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur) pour accéder au guide étape par étape pour les types de transaction **annulation,** **capture de données** et **remboursement.**
 

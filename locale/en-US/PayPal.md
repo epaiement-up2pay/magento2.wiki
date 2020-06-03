@@ -17,7 +17,7 @@ PayPal payment can be performed with two different payment actions:
   * This payment action triggers the transaction type **authorization** for payment method PayPal.
   * The order created in Magento 2 order management will be labeled as **Authorized.**
 
-**2. Capture:** Payments for orders are captured/invoiced automatically.
+**2. Purchase:** Payments for orders are captured/invoiced automatically.
   * This payment action triggers the transaction type **purchase** for payment method PayPal.
   * The order created in Magento 2 order management will be labeled as **Processing.**
 
@@ -45,11 +45,12 @@ Depending on your **Payment Action** settings, there are different options for t
 
  **3. Refund:** Triggers transaction type **refund-capture.** The payment/invoice will be refunded.
 
+You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
 
-## Payment Action **Capture**  
+## Payment Action **Purchase**  
  **1. Refund:** Triggers transaction type **refund-debit.** The payment/invoice will be refunded.
 
-You also have the option of partial **Refund/Capture.** Partial **Refund/Capture** is possible until the payment has been refunded/captured in full.
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.

@@ -13,7 +13,7 @@ iDEAL is a popular e-commerce payment method in the Netherlands. Consumers can m
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
 ## Payment Action
-iDEAL transactions only permit the payment action **Purchase,** which triggers the transaction type **debit** for payment method iDEAL.  
+iDEAL transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method iDEAL.  
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 

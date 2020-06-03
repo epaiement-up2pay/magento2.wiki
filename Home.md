@@ -31,7 +31,7 @@ L’extension Magento 2 prend en charge les modes de paiement suivants:
 - [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Crédit-Agricole)
 - [iDEAL](Modes-De-Paiement-iDEAL)
 - [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)
-- [Paiement sur facture / Paiement anticipé](Modes-De-Paiement-Paiement-sur-facture-et-Paiement-anticipé)
+- [Paiement sur facture / Paiement à l’avance](Modes-De-Paiement-Paiement-sur-facture-et-Paiement-à-l’avance)
 - [PayPal](Modes-De-Paiement-PayPal)
 - [Virement SEPA](Modes-De-Paiement-Virement-SEPA)
 - [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA)

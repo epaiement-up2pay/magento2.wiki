@@ -24,12 +24,12 @@
   - Vous recevrez vos identifiants après avoir conclu un contrat avec Crédit Agricole pour l’[activation](Activation).
   - Cliquez [ici](Test) pour tester les informations d’identification.
 
-### Autorisation et capture de données
+### Autorisation et Achat
 
 Deux actions de paiement sont généralement disponibles:
 
 - **Autorisation:** Uniquement le montant sera autorisé. Vous devez le capturer manuellement par la suite.
-- **Capture de données:** Le montant sera déposé immédiatement et automatiquement.
+- **Achat:** Le montant sera déposé immédiatement et automatiquement.
 
 Selon le mode de paiement, vous pouvez exécuter soit:
 
