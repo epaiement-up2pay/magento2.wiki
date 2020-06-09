@@ -13,7 +13,7 @@ The decision whether a merchant should wait for the payment, or deliver goods/se
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Payment On Invoice / Payment In Advance** to open the Payment On Invoice / Payment In Advance configuration page:</br>
+3. Select **Crédit Agricole Payment On Invoice / Payment In Advance** to open the configuration page:</br>
 
   [![POI/PIA Configuration](img/thumbs/Credit_Agricole_POI_PIA_ed_scal.png)](img/Credit_Agricole_POI_PIA_ed.png)
 

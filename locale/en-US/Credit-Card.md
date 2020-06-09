@@ -5,7 +5,7 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Credit Card** to open the Credit Card configuration page:
+3. Select **Crédit Agricole Credit Card** to open the configuration page:
 
   [![Credit Card Configuration ](img/thumbs/Credit_Agricole_magento2-ee-creditcard-wpp_scal.png)](img/Credit_Agricole_magento2-ee-creditcard-wpp.png) </br>
 

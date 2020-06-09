@@ -6,13 +6,13 @@ Sofort (appelé également Pay Now., Transfert bancaire en ligne., précédemmen
 
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
-3. Sélectionnez **Crédit Agricole Sofort.** pour ouvrir la page de configuration Sofort.:</br>
+3. Sélectionnez **Sofort.** pour ouvrir la page de configuration :</br>
 
 [![Configuration Sofort.](img/thumbs/Credit_Agricole_Sofort._ed_scal.png)](img/Credit_Agricole_Sofort._ed.png)
 
 ## Action de paiement
 
-Les transactions par Sofort n’admettent que l’option **Achat** et la transaction **débit** est déclenchée avec le mode de paiement Sofort.
+Les transactions par Sofort n’admettent que l’option **Achat** et la transaction **Débit** est déclenchée avec le mode de paiement Sofort.
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
@@ -22,22 +22,22 @@ Si ce champ est défini sur **Oui,** des données supplémentaires seront envoy�
 
 ## Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Ventes/Commandes** pour accéder aux opérations de traitement ultérieur:
+1. Sélectionnez **Ventes/Commandes** pour accéder aux opérations de traitement ultérieur :
    ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
 
    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) </br>
 
-2. Cliquez sur **Vue** dans la colonne **Action** pour afficher les détails de la commande. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.:</br>
+2. Cliquez sur **Vue** dans la colonne **Action** pour afficher les détails de la commande. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :</br>
 
    [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) </br>
 
-Sofort prend en charge l’opération de traitement ultérieur **Remboursement** par Virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via Sofort, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
+Sofort prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via Sofort, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
 
-Le type de transaction **Virement SEPA** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
+Le type de transaction **Crédit** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
 
 L’option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu’au remboursement complet du paiement.
 
-Allez sur la page [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur) pour accéder au guide étape par étape pour les types de transaction **annulation,** **capture de données** et **remboursement.**
+Allez sur la page [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur) pour accéder au guide étape par étape pour les types de transaction **Annulation,** **Capture** et **Remboursement.**
 
 ---
 

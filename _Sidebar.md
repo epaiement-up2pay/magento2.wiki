@@ -7,7 +7,7 @@
 * [Accueil](Home)
 * [Installation](Instructions-d'installation)
 * [Configuration](La-Configuration)
-  * [Carte de crédit](Modes-De-Paiement-Carte-de-crédit)
+  * [Carte](Modes-De-Paiement-Carte)
   * [Alipay Cross-border](Modes-De-Paiement-Alipay-Cross‐border)
   * [giropay](Modes-De-Paiement-giropay)
   * [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Crédit-Agricole)

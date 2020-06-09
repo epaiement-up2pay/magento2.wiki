@@ -17,7 +17,7 @@ After successful payment with payment action **Authorization,** payments may be 
 3. On the **Order & Account Information** page click **Void:**
   [![Voiding_3](img/thumbs/Credit_Agricole_Voiding_3_ed_scal.png)](img/Credit_Agricole_Voiding_3_ed.png)</br>
 
-4. A popup window is displayed - confirm your action.
+4. A popup window is displayed - confirm your action:
   ![Voiding_4](img/Credit_Agricole_Voiding_4_ed.png)</br>
 
 5. Have a look at the **Transactions.** The **Transaction Type** should have changed to **Void:**
@@ -53,14 +53,14 @@ To capture the payment manually, you have to create an invoice for your order:
 
 ## Refunding a Payment
 
-Captured/invoiced payments can be refunded via **Credit Memo.** Credit memo creation should be done in the payment specific invoice, otherwise the credit memo will not be processed via Crédit Agricole Payment Processing Gateway but offline.
+Captured/invoiced payments can be refunded via **Credit Memo.** Credit memo creation should be done in the payment specific invoice, otherwise the credit memo will not be processed via the Crédit Agricole Payment Gateway but offline.
 
 1. On your Magento 2 admin panel select **Sales/Invoices.** A list of all invoices is shown:
   ![Refunding](img/Credit_Agricole_Refunding_ed.png) </br>
 
 2. Click **View** to open the invoice you want to refund.
 
-3. On the **Order & Account Information** page click **Credit Memo.**
+3. On the **Order & Account Information** page click **Credit Memo:**
   [![Refunding_3](img/thumbs/Credit_Agricole_Refunding_3_ed_scal.png)](img/Credit_Agricole_Refunding_3_ed.png)</br>
 
 4. For a partial-refund, update specific items to the desired quantity.

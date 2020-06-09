@@ -6,7 +6,7 @@
 
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
-3. Sélectionnez **Crédit Agricole giropay** pour ouvrir la page de configuration giropay:
+3. Sélectionnez **giropay** pour ouvrir la page de configuration :
 
 [![Configuration giropay ](img/thumbs/Credit_Agricole_giropay_ed_scal.png)](img/Credit_Agricole_giropay_ed.png) </br>
 
@@ -16,7 +16,7 @@ Si ce champ est défini sur **Oui,** des données supplémentaires seront envoy�
 
 ## Action de paiement
 
-Le paiement avec le mode de paiement giropay n’admet que l’option **Achat,** qui déclenche le type de transaction **débit.**  
+Le paiement avec le mode de paiement giropay n’admet que l’option **Achat,** qui déclenche le type de transaction **Débit.**  
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
 # Opérations de traitement ultérieur prises en charge

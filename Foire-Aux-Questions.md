@@ -11,11 +11,11 @@ Magento 2 ne supporte le traitement par lots, c’est-à-dire vous ne pouvez pas
 Pour le traitement par lots, utilisez le Portail Smartpaiement Chargement des données en cours. Le Portail Smartpaiement Chargement des données en cours est un outil performant pour accéder et gérer tous types de transaction, de business intelligence et de statistiques.  
 Toutes les opérations de traitement ultérieur effectuées dans le panneau admin Magento 2 s’affichent dans le Portail Smartpaiement Chargement des données en cours, mais pas l’inverse.
 
-## Que signifie capture de données/remboursement hors ligne?
+## Que signifie capture/remboursement hors ligne ?
 
-Les options **Capture de données hors ligne** et **Remboursement hors ligne** sont disponibles dans Magento 2. Les deux options modifient le stock mais ne déclenchent pas un mouvement de paiement. Les montants capturés/remboursés hors ligne ne peuvent pas être capturés/remboursés en ligne avec l’extension de boutique.
+Les options **Capture hors ligne** et **Remboursement hors ligne** sont disponibles dans Magento 2. Les deux options modifient le stock mais ne déclenchent pas un mouvement de paiement. Les montants capturés/remboursés hors ligne ne peuvent pas être capturés/remboursés en ligne avec l’extension de boutique.
 
-_Remarque: Nous vous recommandons vivement ne pas utiliser cette option._
+_Remarque : Nous vous recommandons vivement ne pas utiliser cette option._
 
 ## Quelles fonctionnalités de Magento 2 ne sont pas prises en charge par l’extension Crédit Agricole Magento 2 ?
 

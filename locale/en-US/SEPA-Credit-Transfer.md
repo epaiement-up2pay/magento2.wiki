@@ -7,7 +7,7 @@ SEPA Credit Transfer needs to be set up correctly in order for you to be able to
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole SEPA Credit Transfer** to open the SEPA Credit Transfer configuration page:</br>
+3. Select **Crédit Agricole SEPA Credit Transfer** to open the configuration page:</br>
 
   [![SEPA Credit Transfer Configuration](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_ed_scal.png)](img/Credit_Agricole_SEPA_Credit_Transfer_ed.png)
 
@@ -26,7 +26,7 @@ The following fields are *mandatory:*
 
 # Supported Post-Processing Operations
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 

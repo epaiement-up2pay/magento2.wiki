@@ -6,7 +6,7 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Alipay Cross-border** to open the Alipay Cross-border configuration page:
+3. Select **Crédit Agricole Alipay Cross-border** to open the configuration page:
 
   [![Alipay Cross-border Configuration ](img/thumbs/Credit_Agricole_Alipay_ed_scal.png)](img/Credit_Agricole_Alipay_ed.png) </br>
 

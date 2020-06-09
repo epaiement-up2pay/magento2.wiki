@@ -9,7 +9,7 @@ Ce point est important car `module magento:uninstall` exécute `composer remove`
 
 ## Désinstaller l’extension
 
-Si l’extension Crédit Agricole Magento 2 a été installée via Composer comme nous le recommandons, vous pouvez la désinstaller avec la commande standard Magento:
+Si l’extension Crédit Agricole Magento 2 a été installée via Composer comme nous le recommandons, vous pouvez la désinstaller avec la commande standard Magento :
 
 1. Accédez au [répertoire racine](http://devdocs.magento.com/guides/v2.0/install-gde/basics/basics_docroot.html) de la boutique Magento 2, par exemple `cd /var/www/html/`.
 
@@ -17,7 +17,7 @@ Si l’extension Crédit Agricole Magento 2 a été installée via Composer comm
 2. Exécutez `php bin/magento module:uninstall --backup-db CreditAgricole_PaymentGateway`.
 <!-- Stop exclusion -->
 
-Vous trouverez des informations supplémentaires concernant la «Désinstallation de modules» sur la page [Magento DevDocs](http://devdocs.magento.com/guides/v2.0/install-gde/install/cli/install-cli-uninstall-mods.html).
+Vous trouverez des informations supplémentaires concernant la « Désinstallation de modules » sur la page [Magento DevDocs](http://devdocs.magento.com/guides/v2.0/install-gde/install/cli/install-cli-uninstall-mods.html).
 
 ---
 

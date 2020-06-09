@@ -1,6 +1,6 @@
 ﻿## Description du produit
 
-Il existe différentes solutions e-commerce permettant aux clients d’acheter directement en ligne des marchandises ou services. Crédit Agricole offre des solutions pour les solutions e-commerce les plus courantes. Grâce à nos extensions gratuites, vous pouvez intégrer rapidement et facilement les solutions de paiement Crédit Agricole dans votre boutique en ligne:
+Il existe différentes solutions e-commerce permettant aux clients d’acheter directement en ligne des marchandises ou services. Crédit Agricole offre des solutions pour les solutions e-commerce les plus courantes. Grâce à nos extensions gratuites, vous pouvez intégrer rapidement et facilement les solutions de paiement Crédit Agricole dans votre boutique en ligne :
 
 - Installer votre boutique en ligne sur votre serveur Web.
 - Télécharger l’extension Crédit Agricole.
@@ -11,7 +11,7 @@ Les extensions de boutique Crédit Agricole sont constamment mises à jour et am
 
 Pour toute question concernant nos extensions, veuillez contacter notre [équipe support](Données-de-contact).
 
-Veuillez également nous contacter si vous souhaitez une extension pour une solution e-commerce qui n’est pas prise en charge actuellement par Crédit Agricole. Nous développons continuellement des extensions nouvelles, il se peut donc qu’une extension soit publiée très prochainement pour votre solution e-commerce!
+Veuillez également nous contacter si vous souhaitez une extension pour une solution e-commerce qui n’est pas prise en charge actuellement par Crédit Agricole. Nous développons continuellement des extensions nouvelles, il se peut donc qu’une extension soit publiée très prochainement pour votre solution e-commerce !
 
 ## Modes de paiement acceptés
 

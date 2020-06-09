@@ -5,7 +5,7 @@ Pay by Bank app is currently *available only in the UK.* You can use Pay by Bank
 # Pay by Bank app Configuration
 1. Select **Stores/Configuration.**
 2. Go to **Sales** and scroll down to **Payment Methods.**
-3. Select **Crédit Agricole Pay by Bank app** to open the Pay by Bank app configuration page:
+3. Select **Crédit Agricole Pay by Bank app** to open the configuration page:
 
 [![Pay by bank app Configuration](img/thumbs/Credit_Agricole_Pay_by_Bank_app_ed_scal.png)](img/Credit_Agricole_Pay_by_Bank_app_ed.png) </br>
 

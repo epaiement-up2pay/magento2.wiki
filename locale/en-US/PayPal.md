@@ -5,7 +5,7 @@ PayPal is a global e-commerce business, processing internet payments and money t
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole PayPal** to open the PayPal configuration page:</br>
+3. Select **Crédit Agricole PayPal** to open the configuration page:</br>
 
   [![PayPal Configuration](img/thumbs/Credit_Agricole_PayPal_ed_scal.png)](img/Credit_Agricole_PayPal_ed.png)
 

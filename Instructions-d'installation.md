@@ -1,6 +1,6 @@
 ## Configuration requise
 
-Installer/activer votre serveur Web:
+Installer/activer votre serveur Web :
 
 - Serveur Web (par ex. Apache)
 - PHP 5.6+
@@ -9,7 +9,7 @@ Installer/activer votre serveur Web:
 - Git
 - Composer
 
-Installez les bibliothèques/modules PHP suivants:
+Installez les bibliothèques/modules PHP suivants :
 
 - simplexml
 - cURL
@@ -36,15 +36,15 @@ Nous vous recommandons également d’ajouter Composer à votre PATH, par exempl
 1. Accédez au [répertoire racine](http://devdocs.magento.com/guides/v2.0/install-gde/basics/basics_docroot.html) de la boutique Magento 2, par exemple `cd /var/www/html/`
 
 <!--Start exclusion -->
-2. Ajoutez la dépendance via Composer: <br/>
+2. Ajoutez la dépendance via Composer : <br/>
    `composer require epaiement-up2pay/magento2` <br/>
 
     Composer ajoute à présent les fichiers de l’extension dans le dossier _fournisseur._ L’extension Crédit Agricole Magento 2 est installée mais désactivée.
 <!-- Stop exclusion -->
-3. Activez l’extension et mettez à jour le schéma de base de données:  
+3. Activez l’extension et mettez à jour le schéma de base de données :  
    `php bin/magento setup:upgrade`
 
-4. Exécutez le [compilateur](http://devdocs.magento.com/guides/v2.0/config-guide/cli/config-cli-subcommands-compiler.html) Magento 2:<br/>
+4. Exécutez le [compilateur](http://devdocs.magento.com/guides/v2.0/config-guide/cli/config-cli-subcommands-compiler.html) Magento 2 :<br/>
    `php bin/magento setup:di:compile`
 
    `php bin/magento cron:install`

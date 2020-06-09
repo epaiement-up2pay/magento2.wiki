@@ -5,8 +5,8 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Sofort.** to open the Sofort configuration page:</br>
-<!--in GUI: Pay Now.-->
+3. Select **Crédit Agricole Sofort.** to open the configuration page:</br>
+
   [![Sofort Configuration](img/thumbs/Credit_Agricole_Sofort._ed_scal.png)](img/Credit_Agricole_Sofort._ed.png)
 
 ## Payment Action
@@ -29,7 +29,7 @@ If this field is set to **Yes,** additional data will be sent for the purpose of
 
 Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 

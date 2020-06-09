@@ -8,10 +8,10 @@ Cette extension respecte les règles classiques de Magento. Avant la mise à jou
 
 1. Accédez au [répertoire racine](http://devdocs.magento.com/guides/v2.0/install-gde/basics/basics_docroot.html) de la boutique Magento 2, par exemple `cd /var/www/html/`
 
-2. Mettre à jour le module via Composer:  
+2. Mettre à jour le module via Composer :  
    `composer update`
 
-3. Mettre à jour la base de données:  
+3. Mettre à jour la base de données :  
    `php bin/magento setup:upgrade`
 
 4. Exécutez le [compilateur](http://devdocs.magento.com/guides/v2.0/config-guide/cli/config-cli-subcommands-compiler.html) Magento 2:  

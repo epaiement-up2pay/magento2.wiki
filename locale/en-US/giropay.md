@@ -5,7 +5,7 @@ giropay is a popular e-commerce payment method in Germany. Consumers can make on
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole giropay** to open the giropay configuration page:
+3. Select **Crédit Agricole giropay** to open the configuration page:
 
   [![giropay Configuration ](img/thumbs/Credit_Agricole_giropay_ed_scal.png)](img/Credit_Agricole_giropay_ed.png) </br>
 

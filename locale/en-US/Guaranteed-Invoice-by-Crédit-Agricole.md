@@ -5,14 +5,14 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Guaranteed Invoice by Crédit Agricole** to open the Guaranteed Invoice by Crédit Agricole configuration page:
+3. Select **Crédit Agricole Guaranteed Invoice by Crédit Agricole** to open the configuration page:
 
   [![Guaranteed Invoice Configuration ](img/thumbs/Credit_Agricole_Guaranteed_Invoice_ed_scal.png)](img/Credit_Agricole_Guaranteed_Invoice_ed.png) </br>
 
 ## Payment Action
 Guaranteed Invoice by Crédit Agricole transactions allow only payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice by Crédit Agricole.
 
-Once the order is ready, the transaction can be **captured,** after which the payment will take place and the order can be shipped to the consumer.
+Once the order is ready, the transaction can be captured, after which the payment will take place and the order can be shipped to the consumer.
 
 ## Payment From Specific Countries
 During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.  

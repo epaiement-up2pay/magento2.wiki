@@ -5,7 +5,7 @@ iDEAL is a popular e-commerce payment method in the Netherlands. Consumers can m
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole iDEAL** to open the iDEAL configuration page:
+3. Select **Crédit Agricole iDEAL** to open the configuration page:
 
   [![iDEAL Configuration ](img/thumbs/Credit_Agricole_iDEAL_ed_scal.png)](img/Credit_Agricole_iDEAL_ed.png) </br>
 
@@ -29,7 +29,7 @@ Successful transactions (i.e. payments for orders) are captured/invoiced automat
 
 iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
