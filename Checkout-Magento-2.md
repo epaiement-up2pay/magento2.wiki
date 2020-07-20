@@ -18,7 +18,7 @@ Par défaut, **Livraison** affiche les champs de saisie / informations ci-après
 2. Adresse de livraison/facturation
 3. Résumé de la commande
 
-![Page de paiement Magento 2 – Examen et paiements](img/1_checkout_review_ed.png)
+![Page de paiement Magento 2 – Examen et paiements](img/Credit_Agricole_1_checkout_review_ed.png)
 
 ### Adresse de livraison
 

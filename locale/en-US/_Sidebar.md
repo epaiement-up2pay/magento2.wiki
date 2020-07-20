@@ -18,6 +18,7 @@
   * [SEPA Credit Transfer](SEPA-Credit-Transfer)
   * [SEPA Direct Debit](SEPA-Direct-Debit)
   * [Sofort.](Sofort.)
+* [Magento 2 Checkout](Magento-2-Checkout)
 * [Post-Processing Operations Workflow](Post‐Processing-Operations-Workflow)
 * [Testing](Testing)
 * [Going Live](Going-Live)
