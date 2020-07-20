@@ -18,6 +18,7 @@
   * [Virement SEPA](Modes-De-Paiement-Virement-SEPA)
   * [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA)
   * [Sofort.](Modes-De-Paiement-Sofort.)
+* [Checkout Magento 2](Checkout-Magento-2)
 * [Opérations de traitement ultérieur](Opérations-de-traitement-ultérieur)
 * [Test](Test)
 * [Activation](Activation)
