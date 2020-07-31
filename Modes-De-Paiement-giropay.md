@@ -6,9 +6,9 @@
 
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
-3. Sélectionnez **giropay** pour ouvrir la page de configuration :
+3. Sélectionnez **giropay** pour ouvrir la page de configuration :<br/>
 
-[![Configuration giropay ](img/thumbs/Credit_Agricole_giropay_ed_scal.png)](img/Credit_Agricole_giropay_ed.png) </br>
+[![Configuration giropay ](img/thumbs/Credit_Agricole_giropay_ed_scal.png)](img/Credit_Agricole_giropay_ed.png) <br/>
 
 ## Envoyer des informations supplémentaires
 

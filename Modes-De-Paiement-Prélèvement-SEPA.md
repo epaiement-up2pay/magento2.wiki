@@ -8,7 +8,7 @@ _Le prélèvement SEPA sur cette page se rapporte toujours au prélèvement SEPA
 
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
-3. Sélectionnez **Prélèvement SEPA** pour ouvrir la page de configuration :</br>
+3. Sélectionnez **Prélèvement SEPA** pour ouvrir la page de configuration :<br/>
 
 [![Configuration Prélèvement SEPA](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_ed_scal.png)](img/Credit_Agricole_SEPA_Direct_Debit_ed.png)
 
@@ -48,13 +48,13 @@ Si ce champ est défini sur **Oui,** des données supplémentaires seront envoy�
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Ventes/Commandes** pour accéder aux opérations de traitement ultérieur :
-   ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
+1. Sélectionnez **Ventes/Commandes** pour accéder aux opérations de traitement ultérieur :<br/>
+   ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)<br/>
 
-   [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) </br>
+   [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) <br/>
 
-2. Cliquez sur **Vue** dans la colonne **Action** pour afficher les détails de la commande. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. : </br>
-   [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed.png) </br>
+2. Cliquez sur **Vue** dans la colonne **Action** pour afficher les détails de la commande. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. : <br/>
+   [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed.png) <br/>
 
 En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur prélèvement SEPA :
 

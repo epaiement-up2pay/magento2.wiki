@@ -5,8 +5,8 @@ _Remarque : Vous recevez des informations d’identification non identiques pour
 ---
 
 Ouvrez la [page de configuration du mode de paiement sélectionné](La-Configuration) :
-
-[![Activation](img/thumbs/Credit_Agricole_GoingLive_ed_scal.png)](img/Credit_Agricole_GoingLive_ed.png)</br>
+<br/>
+[![Activation](img/thumbs/Credit_Agricole_GoingLive_ed_scal.png)](img/Credit_Agricole_GoingLive_ed.png)<br/>
 
 - Entrez l’**adresse du serveur Crédit Agricole (URL)** indiquée dans votre contrat Crédit Agricole.
 - (Pour les paiements par carte, entrez l’**adresse de la Crédit Agricole Payment Page v2 (URL WPP v2)** indiquée dans votre contrat Crédit Agricole.)

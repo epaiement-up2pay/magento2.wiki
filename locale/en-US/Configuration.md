@@ -1,12 +1,12 @@
 ## Configure a Payment Method
 
-1. Select **Stores/Configuration:**
-  ![Configure_1](img/Credit_Agricole_Admin_Panel_Level1_full_config1.png)</br>
+1. Select **Stores/Configuration:**<br/>
+  ![Configure_1](img/Credit_Agricole_Admin_Panel_Level1_full_config1_400_2.png)<br/>
 
-2. Go to **Sales** and scroll down to **Payment Methods:**
-  ![Configure_2](img/Credit_Agricole_Admin_Panel_Level1_full_config2.png)</br>
+2. Go to **Sales** and scroll down to **Payment Methods:**<br/>
+  ![Configure_2](img/Credit_Agricole_Admin_Panel_Level1_full_config2_400_2.png)<br/>
 
-3. Select the payment method you want to configure (e.g. Crédit Agricole PayPal).
+3. Select the payment method you want to configure (e.g. PayPal).
 
 
 ### Minimum Configuration Options
@@ -17,7 +17,7 @@ Enter the **MAID** as provided in your Crédit Agricole contract. You receive a 
 Enter the **Secret Key** as provided in your Crédit Agricole contract. You receive a unique **Secret Key** for each payment method.
 * **Title:**  
 Name of payment method as displayed during checkout.
-* **Sort order:**</br>
+* **Sort order:**<br/>
 Determines the order in which the payment methods are displayed to the consumer.
 The higher the number, the further down the payment method will be displayed.
 * **Credentials (Username, Password)** for Crédit Agricole server connection (Crédit Agricole Payment Gateway):  
@@ -28,7 +28,7 @@ The higher the number, the further down the payment method will be displayed.
 ### Authorization and Purchase
 Two payment actions are generally available:
 
-* **Authorization:** The amount will be authorized only. You need to capture it manually later.
+* **Authorization:** The amount will be authorized only. You need to capture it manually later. Capturing is done by creating an invoice in the backend.
 * **Purchase:** The amount will be deposited immediately and automatically.
 
 Depending on the payment method, you can execute either:
@@ -52,3 +52,33 @@ For further payment-method-specific configuration, go to the respective payment 
 
 > _A subsequent update of the Crédit Agricole Magento 2 Extension overwrites all customized images with the latest standard version._  
 > _After an update you have to change your payment method logos/icons again._
+
+## Configuring Emails
+### Order confirmation emails
+The Crédit Agricole Magento 2 Extension creates an order once the consumer clicks on "Place Order" - even if the payment might fail at a later step. This will lead Magento 2 to send an order confirmation email.
+
+If you prefer to not have this email sent, you can disable it by going to `Stores > Settings > Configuration > Sales > Sales Emails` and setting `Enabled` to `No` within the `Order` section.
+
+Further information can be found in the [official Magento Sales Email documentation](https://docs.magento.com/user-guide/configuration/sales/sales-emails.html).
+
+[![order email sending configuration](img/Credit_Agricole_Configuration_Email_Sending_1000.png)](img/Credit_Agricole_Configuration_Email_Sending.png)
+
+### Invoice Emails
+If you configure the `Payment Action` of a payment method as `purchase` the Crédit Agricole Magento 2 Extension will automatically create an invoice for the given order.
+
+By default Magento 2 will send an invoice to the consumer. You can disable it by going to `Stores > Settings > Configuration > Sales > Sales Emails` and setting `Enabled` to `No` within the `Invoice` section.
+
+[![invoice email sending configuration](img/Credit_Agricole_Configuration_Email_Sending_Invoice_1000.png)](img/Credit_Agricole_Configuration_Email_Sending_Invoice.png)
+
+In case you configure the `Payment Action` to `Authorization` no invoice will be created automatically by the Extension. If you do it manually by opening the order and clicking on `Invoice` the same email will be sent if you tick the box for `Email Copy of Invoice`
+
+![manual selection of "Email Copy of Invoice"](img/Credit_Agricole_Configuration_Email_Sending_Invoice_Manual_Selection_500.png)
+
+### Payment Refund Emails / Credit Memo
+By default Magento 2 will send an invoice to the consumer in case you refund money (Credit Memo). You can disable it by going to `Stores > Settings > Configuration > Sales > Sales Emails` and setting `Enabled` to `No` within the `Credit Memo` section.
+
+[![invoice email sending configuration](img/Credit_Agricole_Configuration_Email_Sending_Credit_Memo_1000.png)](img/Credit_Agricole_Configuration_Email_Sending_Credit_Memo.png)
+
+If you do want to send it, be sure to set `Enabled` to `yes` and tick the box for `Email Copy of Credit Memo` when creating it manually.
+
+![manual selection of "Email Copy of Credit Memo"](img/Credit_Agricole_Configuration_Email_Sending_Credit_Memo_Manual_Selection_500.png)

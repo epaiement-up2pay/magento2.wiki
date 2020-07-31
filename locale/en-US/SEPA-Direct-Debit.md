@@ -7,7 +7,7 @@ With SEPA Direct Debit Core, creditors may collect payments in EUR both domestic
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole SEPA Direct Debit** to open the configuration page:</br>
+3. Select **SEPA Direct Debit** to open the configuration page:</br>
 
   [![SEPA Direct Debit Configuration](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_ed_scal.png)](img/Credit_Agricole_SEPA_Direct_Debit_ed.png)
 
@@ -41,12 +41,12 @@ If this field is set to **Yes,** additional data will be sent for the purpose of
 
 # Supported Post-Processing Operations
 1. Select **Sales/Orders** to access post-processing operations:
-  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
+  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)<br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) <br/>
 
-2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:</br>
-  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed.png) </br>
+2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:<br/>
+  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed.png) <br/>
 
 Depending on your **Payment Action** settings, there are different options for the SEPA Direct Debit post-processing operation workflow:
 

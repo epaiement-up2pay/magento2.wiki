@@ -1,10 +1,10 @@
 ## Configurer un mode de paiement
 
-1. Sélectionnez **Boutiques/Configuration :**
-   ![Configure_1](img/Credit_Agricole_Admin_Panel_Level1_full_config1.png)</br>
+1. Sélectionnez **Boutiques/Configuration :**<br/>
+   ![Configure_1](img/Credit_Agricole_Admin_Panel_Level1_full_config1.png)<br/>
 
-2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement :**
-   ![Configure_2](img/Credit_Agricole_Admin_Panel_Level1_full_config2.png)</br>
+2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement :**<br/>
+   ![Configure_2](img/Credit_Agricole_Admin_Panel_Level1_full_config2.png)<br/>
 
 3. Sélectionnez le mode de paiement que vous souhaitez configurer (par exemple PayPal).
 
@@ -17,7 +17,7 @@
   Entrez la **clé de cryptage** indiquée dans votre contrat Crédit Agricole. Vous recevez une **clé de cryptage** unique pour chaque mode de paiement.
 - **Désignation :**  
   Désignation du mode de paiement affiché durant la finalisation de la commande.
-- **Ordre de tri :**</br>
+- **Ordre de tri :**<br/>
   Permet de définir l’ordre d’affichage des modes de paiement pour le consommateur.
   Plus ce nombre est élevé, plus le mode de paiement apparaît en bas.
 - **Informations d’identification (nom d’utilisateur, mot de passe)** pour la connexion au serveur Crédit Agricole (passerelle de paiement Crédit Agricole) :  

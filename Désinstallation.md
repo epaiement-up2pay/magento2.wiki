@@ -4,7 +4,7 @@ Cette extension respecte les règles classiques de Magento 2. Créez une sauvega
 
 ## Configuration requise
 
-Assurez-vous que Composer est installé et disponible dans votre PATH.</br>
+Assurez-vous que Composer est installé et disponible dans votre PATH.<br/>
 Ce point est important car `module magento:uninstall` exécute `composer remove`.
 
 ## Désinstaller l’extension

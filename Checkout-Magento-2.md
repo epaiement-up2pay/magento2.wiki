@@ -95,7 +95,7 @@ Les **conditions générales de vente** sont désactivées par défaut. Vous pou
 4. Définissez le champ **Activer les conditions générales de vente** sur **Oui.**
 5. Cliquez sur **Enregistrer config.** pour enregistrer les modifications.
 
-[![Activer/désactiver les conditions générales de vente](img/thumbs/Credit_Agricole_3_guest_checkout_enable-terms&conditions_ed_scal.png)](img/Credit_Agricole_3_guest_checkout_enable-terms&conditions_ed.png)
+[![Activer/désactiver les conditions générales de vente](img/thumbs/3_guest_checkout_enable-terms&conditions_ed_scal.png)](img/3_guest_checkout_enable-terms&conditions_ed.png)
 
 Vous pouvez aussi ajouter des conditions personnalisées sur votre page de paiement :
 

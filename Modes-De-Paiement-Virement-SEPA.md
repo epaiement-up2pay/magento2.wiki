@@ -8,7 +8,7 @@ Une configuration correcte du virement SEPA est requise pour pouvoir effectuer l
 
 2. Allez sur **Ventes** et défilez jusqu’à **Modes de paiement.**
 
-3. Sélectionnez **Virement SEPA** pour ouvrir la page de configuration :</br>
+3. Sélectionnez **Virement SEPA** pour ouvrir la page de configuration :<br/>
 
 [![Configuration Virement SEPA](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_ed_scal.png)](img/Credit_Agricole_SEPA_Credit_Transfer_ed.png)
 

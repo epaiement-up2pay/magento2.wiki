@@ -5,7 +5,7 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Sofort.** to open the configuration page:</br>
+3. Select **Sofort.** to open the configuration page:</br>
 
   [![Sofort Configuration](img/thumbs/Credit_Agricole_Sofort._ed_scal.png)](img/Credit_Agricole_Sofort._ed.png)
 
@@ -20,12 +20,12 @@ If this field is set to **Yes,** additional data will be sent for the purpose of
 ## Supported Post-Processing Operations
 
 1. Select **Sales/Orders** to access post-processing operations:
-  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
+  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)<br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) <br/>
 
-2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:</br>
-  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) </br>
+2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:<br/>
+  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) <br/>
 
 Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 

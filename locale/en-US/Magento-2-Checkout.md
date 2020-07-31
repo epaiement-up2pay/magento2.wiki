@@ -93,7 +93,7 @@ By default, the shipping address is set up as the billing address. If shipping a
 4. Set the **Enable Terms and Conditions** field to **Yes.**
 5. Click **Save Config** to save your changes.
 
-[![Enable/Disable Terms and Conditions](img/thumbs/Credit_Agricole_3_guest_checkout_enable-terms&conditions_ed_scal.png)](img/Credit_Agricole_3_guest_checkout_enable-terms&conditions_ed.png)
+[![Enable/Disable Terms and Conditions](img/thumbs/3_guest_checkout_enable-terms&conditions_ed_scal.png)](img/3_guest_checkout_enable-terms&conditions_ed.png)
 
 You can also add custom conditions to your checkout page:
 1. Select **Stores/Terms and Conditions.**

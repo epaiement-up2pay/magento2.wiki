@@ -6,9 +6,9 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Alipay Cross-border** to open the configuration page:
+3. Select **Alipay Cross-border** to open the configuration page:
 
-  [![Alipay Cross-border Configuration ](img/thumbs/Credit_Agricole_Alipay_ed_scal.png)](img/Credit_Agricole_Alipay_ed.png) </br>
+  [![Alipay Cross-border Configuration ](img/thumbs/Credit_Agricole_Alipay_ed_scal.png)](img/Credit_Agricole_Alipay_ed.png) <br/>
 
 ## Send Additional Information
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
@@ -19,13 +19,13 @@ Successful transactions (i.e. payments for orders) are captured/invoiced automat
 
 
 # Supported Post-Processing Operations
-1. Select **Sales/Orders** to access post-processing operations:
-  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
+1. Select **Sales/Orders** to access post-processing operations:<br/>
+  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)<br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) <br/>
 
-2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:</br>
-  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) </br>
+2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:<br/>
+  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Processing_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Processing_ed.png) <br/>
 
 Alipay Cross-border supports the post-processing operation **Refund.**  
 

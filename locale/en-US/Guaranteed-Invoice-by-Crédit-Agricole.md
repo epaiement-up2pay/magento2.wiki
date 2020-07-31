@@ -5,9 +5,9 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole Guaranteed Invoice by Crédit Agricole** to open the configuration page:
+3. Select **Guaranteed Invoice by Crédit Agricole** to open the configuration page:
 
-  [![Guaranteed Invoice Configuration ](img/thumbs/Credit_Agricole_Guaranteed_Invoice_ed_scal.png)](img/Credit_Agricole_Guaranteed_Invoice_ed.png) </br>
+  [![Guaranteed Invoice Configuration ](img/thumbs/Credit_Agricole_Guaranteed_Invoice_ed_scal.png)](img/Credit_Agricole_Guaranteed_Invoice_ed.png) <br/>
 
 ## Payment Action
 Guaranteed Invoice by Crédit Agricole transactions allow only payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice by Crédit Agricole.
@@ -35,13 +35,13 @@ Select the maximum amount according to your Crédit Agricole contract.
 
 # Supported Post-Processing Operations
 
-1. Select **Sales/Orders** to access post-processing operations:
-  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)</br>
+1. Select **Sales/Orders** to access post-processing operations:<br/>
+  ![PostPro_Step1](img/Credit_Agricole_Post_Processing_1.png)<br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_Sales_Orders_Table_ed_scal.png)](img/Credit_Agricole_Sales_Orders_Table_ed.png) <br/>
 
-2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:</br>
-  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed.png) </br>
+2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:<br/>
+  [![Transaction_details](img/thumbs/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed_scal.png)](img/Credit_Agricole_Order_Account_Information_Status_Pending_Payment_ed.png) <br/>
 
 After successful authorization, the following post-processing operations are possible:
 

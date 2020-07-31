@@ -23,7 +23,7 @@ Si vous avez besoin d’aide, contactez gratuitement l’[équipe support Crédi
 
 ## Modes de paiement acceptés
 
-L’extension Magento 2 prend en charge les modes de paiement suivants :
+L’extension Crédit Agricole Magento 2 prend en charge les modes de paiement suivants :
 
 - [Carte](Modes-De-Paiement-Carte)
 - [Alipay Cross-border](Modes-De-Paiement-Alipay-Cross‐border)
@@ -52,7 +52,13 @@ Tous les modes de paiement listés peuvent être testés gratuitement.
 - Japonais
 - Coréen
 
+## Intégration de Crédit Agricole Payment Page v2
+
+L’extension Crédit Agricole Magento 2 permet une parfaite intégration avec [Crédit Agricole Payment Page v2](https://doc.wirecard.com/PaymentPageSolutions.html#PPv2).
+
+Crédit Agricole Payment Page v2 est une solution de paiement en ligne qui associe une interface utilisateur hautement personnalisable et un traitement efficace des paiements. Elle vous permet de modifier l’aspect et la convivialité de votre page de paiement, ce qui améliore l’expérience utilisateur pour vos consommateurs.
+
 ## Modes de paiement supplémentaires
 
-Ajoutez d’autres modes de paiement avec le [Paiement SDK PHP Crédit Agricole](https://github.com/wirecard/paymentSDK-php) ou notre [REST API Crédit Agricole](https://doc.wirecard.com).</br>
+Ajoutez d’autres modes de paiement avec le [Paiement SDK PHP Crédit Agricole](https://github.com/wirecard/paymentSDK-php) ou notre [REST API Crédit Agricole](https://doc.wirecard.com).<br/>
 Souhaitez-vous apporter votre contribution ? Envoyez-nous directement ici une pull-request sur GitHub et nous vous contacterons.

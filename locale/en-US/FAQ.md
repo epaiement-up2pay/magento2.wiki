@@ -30,7 +30,7 @@ Unfortunately, the extension does currently not support
 
   > _To verify if cron jobs are running, access the Magento 2 logs in your Magento 2 installation directory under `var/log/system.log`. If cron jobs are running, you find entries named "CréditAgricoleTransactionUpdater"._
 
-  If cron jobs are not running, check if you followed the [installation instructions](Installation) correctly.
+  If cron jobs are not running, check if you followed the [installation instructions](Installation) correctly. Further information can also be found on the [Testing](Testing#cronjobs) page.
 
 - The extension has not yet received a payment notification from the Crédit Agricole Payment Gateway.
 
@@ -54,6 +54,9 @@ Check the status again later.
 - Transactions have not yet been captured.
 
   > _The invoice for an order is created upon [capture](Post‐Processing-Operations-Workflow)._
+
+## Why am I unable to test PayPal with the test-credentials?
+PayPal doesn't allow the same order id twice. This can be the case if you are using a fresh install. Please consider this [information](https://github.com/epaiement-up2pay/magento2/wiki/Testing#testing-paypal-payments).
 
 ## What do I have to consider if I expect a large volume of transactions?
 

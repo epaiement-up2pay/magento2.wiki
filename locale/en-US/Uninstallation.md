@@ -3,7 +3,7 @@ Uninstallation removes all extension software components. However, uninstalling 
 This extension follows the standard Magento 2 rules. Create a full backup of your shop ecosystem as a fallback before you uninstall the extension.
 
 ## Requirements
-Make sure that Composer is installed and available in your PATH.</br>
+Make sure that Composer is installed and available in your PATH.<br/>
 This is important because `magento module:uninstall` calls `composer remove`.
 
 ## Uninstalling the Extension

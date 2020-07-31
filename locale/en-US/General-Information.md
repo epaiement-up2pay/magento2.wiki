@@ -16,16 +16,16 @@ All Crédit Agricole Shop Extensions are free of charge; please be sure to agree
 ## Free Trial
 
 Test the Crédit Agricole Magento 2 Extension now - *no costs, no charges, no contract, no commitment.*  
-The extension is pre-configured with test data, so just install it and get started.  
+The extension is preconfigured with test data, so just install it and get started.  
 If you need any help, contact [Crédit Agricole Support](Contact-Information) for free.
 
 <!--Start Exclusion--><!--Stop Exclusion-->
 
 ## Supported Payment Methods
 
-The Magento 2 Extension supports the following payment methods:
+The Crédit Agricole Magento 2 Extension supports the following payment methods:
 
-* [Credit Card](Credit-Card)
+* [Card Payments](Card-Payments)
 * [Alipay Cross-border](Alipay-Cross‐border)
 * [giropay](giropay)
 * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
@@ -60,5 +60,5 @@ Crédit Agricole Payment Page v2 is an online checkout solution which combines a
 
 ## Additional Payment Methods  
 
-Add more payment methods with the [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Crédit Agricole REST API](https://doc.wirecard.com).</br>
+Add more payment methods with the [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Crédit Agricole REST API](https://doc.wirecard.com).<br/>
 Want to contribute? Send us a pull-request right here on GitHub and we will get in touch with you.  

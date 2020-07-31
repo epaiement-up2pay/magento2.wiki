@@ -7,7 +7,7 @@ SEPA Credit Transfer needs to be set up correctly in order for you to be able to
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Crédit Agricole SEPA Credit Transfer** to open the configuration page:</br>
+3. Select **SEPA Credit Transfer** to open the configuration page:</br>
 
   [![SEPA Credit Transfer Configuration](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_ed_scal.png)](img/Credit_Agricole_SEPA_Credit_Transfer_ed.png)
 

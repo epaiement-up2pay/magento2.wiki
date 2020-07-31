@@ -57,7 +57,7 @@ We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y g
 
    The command should list *CreditAgricole_PaymentGateway* among the enabled extensions.
 
-   * You may also view the file `app/etc/config.php` to see which extensions are enabled.</br> If the Crédit Agricole Magento 2 Extension is enabled, the file contains an entry like </br> *CreditAgricole_PaymentGateway => 1*
+   * You may also view the file `app/etc/config.php` to see which extensions are enabled.<br/> If the Crédit Agricole Magento 2 Extension is enabled, the file contains an entry like <br/> *CreditAgricole_PaymentGateway => 1*
 
   <!--You may also find a list of all enabled extensions via the admin panel of your shop: **Stores/Configuration/Advanced/Advanced.**-->
 
