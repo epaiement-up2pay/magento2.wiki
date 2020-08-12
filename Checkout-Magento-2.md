@@ -3,7 +3,7 @@
 Le paiement Magento 2 comprend deux étapes :
 
 - **Livraison**
-- **Examen et paiements**
+- **Validation et paiement**
 
 Par défaut, **Livraison** affiche les champs de saisie / informations ci-après :
 

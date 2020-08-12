@@ -30,6 +30,18 @@ Install the following PHP libraries/modules:
 We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y git`  
 `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
 
+## Browser compatibility
+<b>Supported desktop browsers</b>
+* Chrome
+* Safari (MacOS)
+* Firefox
+* Edge
+* Internet Explorer 11
+
+<b>Supported mobile browsers</b>
+* Chrome
+* Safari
+
 ## Installing the Extension
 1. Navigate to the [root directory](http://devdocs.magento.com/guides/v2.0/install-gde/basics/basics_docroot.html) of the Magento 2 shop, e.g. `cd /var/www/html/`
 

@@ -43,12 +43,19 @@ For further payment-method-specific configuration, go to the respective payment 
  The Crédit Agricole Magento 2 Extension is equipped with default images of payment method logos/icons. You can replace them with your own payment method images:
 
  1. **Requirement:** The Crédit Agricole Magento 2 Extension must be [installed](Installation) on your server.
- 2. On your server, go to your Magento 2 installation directory.
- 3. Go to the ``view``/``frontend``/``web``/``images`` subfolder.
+ 2. On your server, go to your Magento 2 project root directory.
+ 3. Go to the ``vendor``/``wirecard``/``magento2-ee``/``view``/``frontend``/``web``/``images`` subfolder.
  4. Replace the logos/icons there with your own.
     - Use the same names as for the default images.  
     - Format of images must be ``.png``.  
     - You can find the default images in the [Crédit Agricole Magento 2 Extension Repository](https://github.com/epaiement-up2pay/magento2/tree/master/view/frontend/web/images).
+ 5. Go back to the root directory and run:
+    - `php bin/magento cache:clean`
+    - `php bin/magento setup:static-content:deploy -f` (Manual static content deployment is not required in "default" and "developer" modes. In "default" and "developer" modes static contents are being deployed automatically on demand. )
+  
+    
+If you face permission / ownership issues during SSH / SFTP session, please refer to magento official documentation 
+[https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli.html#config-install-cli-first]
 
 > _A subsequent update of the Crédit Agricole Magento 2 Extension overwrites all customized images with the latest standard version._  
 > _After an update you have to change your payment method logos/icons again._
