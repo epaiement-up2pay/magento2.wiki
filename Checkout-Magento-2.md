@@ -12,7 +12,7 @@ Par défaut, **Livraison** affiche les champs de saisie / informations ci-après
 
 [![Page de paiement Magento 2 - Livraison](img/thumbs/Credit_Agricole_1_checkout_shipping_scal.png)](img/Credit_Agricole_1_checkout_shipping.png)
 
-**Examen et paiements** affiche les informations suivantes :
+**Validation et paiement** affiche les informations suivantes :
 
 1. [Mode de paiement](Accueil#modes-de-paiement-acceptés) sélectionné
 2. Adresse de livraison/facturation
