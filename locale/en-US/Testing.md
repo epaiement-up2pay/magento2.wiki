@@ -1,5 +1,12 @@
 You can test each payment method for free. This page provides you with the necessary test credentials.
 
+## Cronjobs ##
+
+The Extension polls the Wirecard Server in a 15-minute interval for updates on the transactions.
+During testing you might want to speed this up. For this you have two options
+1. decrease the cron interval - the cronjob including the interval is defined in `etc/crontab.xml` of this extension - and compare the [respective FAQ entry](FAQ#what-do-i-have-to-consider-if-i-expect-a-large-volume-of-transactions)
+2. if you have access to the commandline on the server and have https://github.com/netz98/n98-magerun installed you can run `n98 sys:cron:run` which will then prompt you with available cronjobs. Select wirecard-update-payments.
+
 ## Authentication Test Credentials
 
 The Crédit Agricole Magento 2 Extension is preconfigured with test data for
@@ -74,6 +81,37 @@ No further input required.
 | WD PayPal TEST | paypal.buyer2<span></span>@wirecard.com | Wirecardbuyer |
 
 > For additional information and test credentials, see [PayPal Test Credentials](https://doc.wirecard.com/PayPal_Main.html#PayPal_TestCredentials).
+
+
+### Testing PayPal Payments
+
+| Account Name | Username | Password |
+| --- | --- | --- |
+| WD PayPal TEST | paypal.buyer2<span></span>@wirecard.com | Wirecardbuyer |
+
+> For additional information and test credentials, see [PayPal Test Credentials](https://doc.wirecard.com/PayPal_Main.html#PayPal_TestCredentials).
+
+**Keep in mind** <br/>
+PayPal has a feature that ensure that no merchant can send the same order number twice. If the order number has already been registered at PayPal side the following error message appears. This will be the case if you test with the pre-configured credentials using a fresh install of your Shop System.
+
+![Error message in case of duplicate order id](img/Credit_Agricole_PayPal_OrderNumber_Error_2.png)
+
+Approaches to overcome this challenge:
+
+1. If you have access to the database you can alter the upcoming order ids by executing the following code **with a new long random number** `ALTER TABLE sequence_order_1 AUTO_INCREMENT = 1234567;`. This will work only if you have a single store. If you have multiple stores check the next chapter. Alternatively you can execute the following SQL statement in your database. It will set the AUTO_INCREMENT to a long random number: `SET @sql = CONCAT("ALTER TABLE sequence_order_1 AUTO_INCREMENT = ", FLOOR(RAND()*1000000000)); PREPARE st FROM @sql; EXECUTE st;`
+
+2. If you prefer not to change the order number you can also change the order prefix by executing the following SQL command in your database: `UPDATE sales_sequence_profile SET prefix = 'RANDOMSTRING-' WHERE meta_id = 5;` meta_id=5 only works if you have a single store, for multiple stores see below.
+
+3. If you prefer to leave Magento 2 untouched and have access to the code you can search for the file `PayPalTransactionFactory.php` there you will find the following line
+`$this->transaction->setOrderNumber($this->orderId);` this can be changed by adding a random string before the order id. E.g. `$this->transaction->setOrderNumber("randomStringButNotThisOne".$this->orderId);`
+
+4. You can also make use of <i>third-party extension<i/> which will help you to change the order ids. Please note that this possible way is **not** supported by Wirecard.
+
+**Testing PayPal with multiple stores** <br/>
+If you have multiple stores use the following commands to get the meta IDs / sequence_table names `select * FROM sales_sequence_meta WHERE sequence_table LIKE '%order%';`.
+
+With this information either set the prefix in this table `select * FROM sales_sequence_profile;` for the correct meta_id or update the AUTO_INCREMENT value for the correct sequence_table.
+
 
 ### Testing SEPA Direct Debit Payments
 
